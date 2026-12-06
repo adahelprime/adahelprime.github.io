@@ -1,0 +1,221 @@
+{
+  "updatedAt": "2026-12-06T02:54:25.269Z",
+  "community": {
+    "community": {
+      "name": "ADAHELPRIME",
+      "members": 2974,
+      "description": "",
+      "icon": "https://cdn.discordapp.com/icons/1502313346915897465/f7053062331b9b6e81cc569ad101f6ea.png",
+      "invite": "https://discord.gg/vA8DfuV5mR"
+    },
+    "guild": {
+      "name": "AUREN TERRA",
+      "members": 140,
+      "description": "",
+      "icon": "https://cdn.discordapp.com/icons/1559268689575026710/9a54c7b3a7fd0106f1d42fe205a4c75b.png",
+      "invite": "https://discord.gg/hDbDvgZHmk"
+    },
+    "channels": {
+      "discord": [
+        {
+          "label": "Chat general",
+          "url": "https://discord.com/channels/1502313346915897465/1502330210417377410"
+        },
+        {
+          "label": "Reglas del servidor",
+          "url": "https://discord.com/channels/1502313346915897465/1502595995232636948"
+        },
+        {
+          "label": "Guía del servidor",
+          "url": "https://discord.com/channels/1502313346915897465/1563501405346603118"
+        },
+        {
+          "label": "Contenido de la comunidad",
+          "url": "https://discord.com/channels/1502313346915897465/1552683771042603018"
+        }
+      ],
+      "gremio": [
+        {
+          "label": "Reclutamiento de Auren Terra",
+          "url": "https://discord.com/channels/1502313346915897465/1502542554292424724"
+        }
+      ],
+      "porte": [
+        {
+          "label": "Anuncios de transporte",
+          "url": "https://discord.com/channels/1502313346915897465/1566397788978155590"
+        },
+        {
+          "label": "Builds para transportar",
+          "url": "https://discord.com/channels/1502313346915897465/1563286191241957376"
+        },
+        {
+          "label": "Builds de escolta",
+          "url": "https://discord.com/channels/1502313346915897465/1567068641495875624"
+        }
+      ],
+      "equipo": [
+        {
+          "label": "Constructor de builds",
+          "url": "https://discord.com/channels/1502313346915897465/1553018736066429031"
+        },
+        {
+          "label": "Bomb",
+          "url": "https://discord.com/channels/1502313346915897465/1574584151225409537"
+        },
+        {
+          "label": "Estáticas",
+          "url": "https://discord.com/channels/1502313346915897465/1573976163230158890"
+        },
+        {
+          "label": "Grupales",
+          "url": "https://discord.com/channels/1502313346915897465/1573976193970212976"
+        },
+        {
+          "label": "Gankeo",
+          "url": "https://discord.com/channels/1502313346915897465/1573976226488389703"
+        },
+        {
+          "label": "Rastreo",
+          "url": "https://discord.com/channels/1502313346915897465/1573976694841155614"
+        }
+      ],
+      "contenido": [
+        {
+          "label": "Avisos de Kick",
+          "url": "https://discord.com/channels/1502313346915897465/1516115885369065482"
+        },
+        {
+          "label": "YouTube en Discord",
+          "url": "https://discord.com/channels/1502313346915897465/1502332586234740918"
+        },
+        {
+          "label": "TikTok en Discord",
+          "url": "https://discord.com/channels/1502313346915897465/1502332567804706826"
+        },
+        {
+          "label": "Contenido de la comunidad",
+          "url": "https://discord.com/channels/1502313346915897465/1552683771042603018"
+        }
+      ],
+      "faccion": [
+        {
+          "label": "Builds de facciones",
+          "url": "https://discord.com/channels/1502313346915897465/1555546097827713205"
+        },
+        {
+          "label": "Crafteo de capas de facción",
+          "url": "https://discord.com/channels/1502313346915897465/1512359356526628935"
+        }
+      ]
+    },
+    "builds": {
+      "1563286191241957376": [
+        {
+          "label": "BUILD PARA TRANSPORTE - OSO T8",
+          "url": "https://discord.com/channels/1502313346915897465/1567070591654170654"
+        },
+        {
+          "label": "BUILD PARA TRANSPORTE - OSO PESCADOR",
+          "url": "https://discord.com/channels/1502313346915897465/1567070306106081380"
+        },
+        {
+          "label": "BUILD PARA TRANSPORTE - JABALI T8",
+          "url": "https://discord.com/channels/1502313346915897465/1567070043228082237"
+        }
+      ],
+      "1567068641495875624": [
+        {
+          "label": "BUILD HEALER - BASTON DE INFORTUNIO",
+          "url": "https://discord.com/channels/1502313346915897465/1567100115104178186"
+        },
+        {
+          "label": "BUILD DPS - ARCO LARGO",
+          "url": "https://discord.com/channels/1502313346915897465/1567098708422688909"
+        },
+        {
+          "label": "BUILD DPS - BRAZALES DE BATALLA",
+          "url": "https://discord.com/channels/1502313346915897465/1567097509195677787"
+        }
+      ],
+      "1574584151225409537": [
+        {
+          "label": "BOMB DE ARCOS",
+          "url": "https://discord.com/channels/1502313346915897465/1575994929782464515"
+        }
+      ],
+      "1555546097827713205": [
+        {
+          "label": "BUILD DEBUFFER - INVOCADOR OSCURO",
+          "url": "https://discord.com/channels/1502313346915897465/1567141073384374272"
+        },
+        {
+          "label": "BUILD HEALER - BASTON CAIDO",
+          "url": "https://discord.com/channels/1502313346915897465/1567104901472063528"
+        },
+        {
+          "label": "BUILD DPS - ARCO LARGO",
+          "url": "https://discord.com/channels/1502313346915897465/1567103411235594322"
+        }
+      ]
+    },
+    "transport": {
+      "route": "LYM → CAERLEON → LYM",
+      "meeting": "Yew Wood · Puesto #2",
+      "announcement": {
+        "departure": 1796432584,
+        "url": "https://discord.com/channels/1502313346915897465/1566397788978155590/1578569871292108841"
+      }
+    },
+    "cape": {
+      "label": "🧵 Crafteo de capas: Capa de Lymhurst T4",
+      "url": "https://discord.com/channels/1502313346915897465/1512359356526628935/1567565505403822205"
+    }
+  },
+  "replay": {
+    "replay": {
+      "title": "FULL FACCIONES - LYMHURST/TRANSPORTE- CAMPAMENTOS Y OUTPOST @ADAHELPRIME",
+      "published_at": "2026-12-04T13:06:37+00:00",
+      "url": "https://kick.com/adahelprime/videos/01a24129-ef48-79f9-bd04-bb12d2cfd54c",
+      "thumbnail": "./assets/ultima-repeticion-kick.jpg"
+    }
+  },
+  "videos/youtube": {
+    "videos": [
+      {
+        "title": "LYMHURST - ALBION ONLINE FACTION WARFARE",
+        "url": "https://www.youtube.com/watch?v=zwQgbsr-tqI",
+        "thumbnail": "https://i.ytimg.com/vi/zwQgbsr-tqI/mqdefault.jpg"
+      },
+      {
+        "title": "LYMHURST - ALBION ONLINE FACTION WARFARE",
+        "url": "https://www.youtube.com/watch?v=fHElb4kn7Bo",
+        "thumbnail": "https://i.ytimg.com/vi/fHElb4kn7Bo/mqdefault.jpg"
+      },
+      {
+        "title": "LYMHURST - ALBION ONLINE FACTION WARFARE",
+        "url": "https://www.youtube.com/watch?v=xDnGTRqp-Zg",
+        "thumbnail": "https://i.ytimg.com/vi/xDnGTRqp-Zg/mqdefault.jpg"
+      }
+    ]
+  },
+  "videos/tiktok": {
+    "videos": [
+      {
+        "title": "AUREN TERRA RECLUTA , EL GREMIO QUE NO VA A ZONA NEGRA A GANAR , NO VA A PERDER , VAMOS A PELEAR Y SI CAEMOS NOS LLEVAMOS A LA MAYOR CANTIDAD CON NOSOTROS , UNETE AL UNICO CALLER Q NO MANDO COMUNICADO DE QUE LE ROBARON LA PLATA DEL GREMIO ,",
+        "url": "https://www.tiktok.com/@adahelprime/video/7715858342832311572",
+        "thumbnail": ""
+      },
+      {
+        "title": "LYM VS FORT EN ZONA ROJA POR 1 CAMPAMENTO #albiononline #ALBION #LYMHURST #kickclips #adahelprime #adahel #ADAHELGAMES #TWITCH #MMORPG",
+        "url": "https://www.tiktok.com/@adahelprime/video/7713511635717213460",
+        "thumbnail": ""
+      },
+      {
+        "title": "CUANDO LLEGAMOS EL MAPA NO TENIA PKS , DE LA NADA 19PKS , UNA BOMB Y UNA PARTY DE PELEA T7 EQUIVALENTE , LA BOMB ZONEO A CREAGMORR Y LA PARTY DE PELEA SE QUEDO EN LONGTIMBER GLEN PERO NO DESMONTO COMPLETA , ALGUNOS NO DESMONTARON DESPUES DE",
+        "url": "https://www.tiktok.com/@adahelprime/video/7713507738571033876",
+        "thumbnail": ""
+      }
+    ]
+  }
+}
