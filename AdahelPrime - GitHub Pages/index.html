@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#141519">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; connect-src 'self'; frame-src https://player.kick.com; base-uri 'none'; form-action 'none'">
+  <title>AdahelPrime</title>
+  <link rel="stylesheet" href="./community-office.css?v=20261129-deck1">
+  <link rel="stylesheet" href="./community-office-effects.css?v=20261122-reflection1">
+  <link rel="stylesheet" href="./community-office-prime.css?v=20261122-black2">
+  <link rel="stylesheet" href="./community-office-motion.css?v=20261122-reflection1">
+  <link rel="stylesheet" href="./adahelprime.css?v=4">
+  <script src="./adahelprime.js?v=5" defer></script>
+  <script src="./adahelprime-community.js?v=1" defer></script>
+  <script src="./community-office-motion.js?v=adahelprime1" defer></script>
+  <script src="./community-office-effects.js?v=20261128-forge-effects1" defer></script>
+</head>
+<body class="prime-theme adahelprime-site">
+  <div class="prime-atmosphere" aria-hidden="true"></div>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="./assets/community-prime-wordmark.png" alt="AdahelPrime" width="172" height="108">
+    </div>
+    <nav aria-label="AdahelPrime">
+      <a href="#stream" aria-current="page"><span aria-hidden="true">▷</span> Stream</a>
+      <a href="#discord"><span aria-hidden="true">◈</span> Discord</a>
+      <a href="#gremio"><span aria-hidden="true">♜</span> Gremio</a>
+      <a href="#porte"><span aria-hidden="true">⇄</span> Porte</a>
+      <a href="#equipo"><span aria-hidden="true">⚔</span> Equipo</a>
+      <a href="#contenido"><span aria-hidden="true">⊞</span> Contenido</a>
+      <a href="#faccion"><span aria-hidden="true">⚑</span> Facción</a>
+    </nav>
+  </aside>
+  <main>
+    <header class="top">
+      <h1 id="view-title">Stream</h1>
+      <p class="muted" id="snapshot-date"></p>
+    </header>
+
+    <div class="content">
+      <section id="stream" aria-label="Stream">
+        <div class="hero">
+          <div><p class="kicker">Albion Online</p><h2>AdahelPrime</h2></div>
+          <img src="./assets/community-prime-wordmark.png" alt="" width="340" height="200">
+        </div>
+        <div class="stream-panels">
+          <article class="panel stream-panel">
+            <header class="panel-head"><h2>Último directo</h2></header>
+            <div class="stream-body">
+              <a id="replay-art" class="stream-cover" href="https://kick.com/adahelprime/videos" target="_blank" rel="noopener" aria-label="Ver repeticiones en Kick">
+                <img id="replay-cover" alt="" hidden>
+                <span aria-hidden="true">▷</span>
+              </a>
+              <h3 id="replay-title">Cargando repetición…</h3>
+              <time class="muted" id="replay-date" hidden></time>
+              <a id="replay-link" class="button" href="https://kick.com/adahelprime/videos" target="_blank" rel="noopener">Ver repeticiones en Kick ↗</a>
+            </div>
+          </article>
+          <article class="panel stream-panel">
+            <header class="panel-head"><h2>Directo en Kick</h2></header>
+            <div class="stream-body">
+
+              <a id="kick-offline" class="stream-cover" href="https://kick.com/adahelprime/videos" target="_blank" rel="noopener" aria-label="Ver el último directo de AdahelPrime en Kick">
+                <img id="kick-offline-cover" alt="" hidden>
+                <span class="live-preview-label" aria-hidden="true">Último directo de AdahelPrime</span>
+                <span class="live-preview-play" aria-hidden="true">▷</span>
+              </a>
+              <iframe id="kick-player" class="kick-player" title="Directo de AdahelPrime en Kick" referrerpolicy="no-referrer" allowfullscreen hidden></iframe>
+
+              <button class="primary" id="show-kick-player" type="button" aria-expanded="false" aria-controls="kick-player">Ver reproductor de Kick</button>
+              <a id="live-link" class="button" href="https://kick.com/adahelprime" target="_blank" rel="noopener">Abrir canal de Kick ↗</a>
+            </div>
+          </article>
+          <article class="panel stream-panel">
+            <header class="panel-head"><h2>Últimos videos</h2></header>
+            <div class="stream-body social-feed">
+              <div>
+                <h3><a href="https://www.youtube.com/@AdahelPrime" target="_blank" rel="noopener">YouTube ↗</a></h3>
+                <ul id="youtube-items"><li class="muted">Cargando videos…</li></ul>
+              </div>
+              <div>
+                <h3><a href="https://www.tiktok.com/@adahelprime" target="_blank" rel="noopener">TikTok ↗</a></h3>
+                <ul id="tiktok-items"><li class="muted">Cargando videos…</li></ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="discord" class="directory-view" aria-label="Discord" hidden>
+        <div class="directory-grid">
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Comunidad de AdahelPrime</h2></header>
+            <div class="directory-body">
+              <div class="directory-identity">
+                <img id="community-icon" width="64" height="64" alt="" hidden>
+                <div><h3 id="community-name">AdahelPrime</h3><p class="muted" id="community-members"></p></div>
+              </div>
+              <p class="muted" id="community-description">Consultando la comunidad en Discord…</p>
+              <a id="community-invite" class="button primary" href="https://discord.gg/vA8DfuV5mR" target="_blank" rel="noopener">Unirme al Discord ↗</a>
+            </div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Canales de la comunidad</h2></header>
+            <div class="directory-body"><ul class="directory-links" data-channels="discord"></ul></div>
+          </article>
+        </div>
+      </section>
+      <section id="gremio" class="directory-view" aria-label="Gremio" hidden>
+        <div class="directory-grid">
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Auren Terra</h2></header>
+            <div class="directory-body">
+              <div class="directory-identity">
+                <img id="guild-icon" width="64" height="64" alt="" hidden>
+                <div><h3 id="guild-name">Auren Terra</h3><p class="muted" id="guild-members"></p></div>
+              </div>
+              <p class="muted" id="guild-description">El servidor del gremio en Discord.</p>
+              <a id="guild-invite" class="button primary" href="https://discord.gg/hDbDvgZHmk" target="_blank" rel="noopener">Ir al Discord del gremio ↗</a>
+            </div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Reclutamiento</h2></header>
+            <div class="directory-body">
+              <p class="muted">Consulta el aviso del gremio en la comunidad de AdahelPrime.</p>
+              <ul class="directory-links" data-channels="gremio"></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="porte" class="directory-view" aria-label="Porte" hidden>
+        <div class="directory-grid">
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Salida de transporte</h2><span id="porte-state" class="pill" role="status">Consultando…</span></header>
+            <div class="directory-body">
+              <h3 id="porte-route"></h3>
+              <dl class="directory-facts">
+                <div><dt>Encuentro</dt><dd id="porte-meeting">—</dd></div>
+                <div><dt id="porte-date-label">Salida</dt><dd><time id="porte-date">—</time></dd></div>
+              </dl>
+              <a id="porte-post" class="button primary" target="_blank" rel="noopener" hidden>Ver anuncio en Discord ↗</a>
+              <ul class="directory-links" data-channels="porte"></ul>
+            </div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Equipo para transporte y escolta</h2></header>
+            <div class="directory-body">
+              <h3>Monturas de transporte</h3>
+              <ul class="directory-links" data-builds="1563286191241957376"></ul>
+              <h3>Builds de escolta</h3>
+              <ul class="directory-links" data-builds="1567068641495875624"></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="equipo" class="directory-view" aria-label="Equipo" hidden>
+        <div class="directory-grid">
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Foros de builds</h2></header>
+            <div class="directory-body"><ul class="directory-links" data-channels="equipo"></ul></div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Builds destacadas</h2></header>
+            <div class="directory-body">
+              <h3>Bomb</h3>
+              <ul class="directory-links" data-builds="1574584151225409537"></ul>
+              <h3>Facciones</h3>
+              <ul class="directory-links" data-builds="1555546097827713205"></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="contenido" class="directory-view" aria-label="Contenido" hidden>
+        <div class="directory-grid directory-grid-three">
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>YouTube</h2></header>
+            <div class="directory-body social-feed">
+              <ul id="youtube-content"><li class="muted">Cargando videos…</li></ul>
+              <a class="button" href="https://www.youtube.com/@AdahelPrime" target="_blank" rel="noopener">Ver canal de YouTube ↗</a>
+            </div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>TikTok</h2></header>
+            <div class="directory-body social-feed">
+              <ul id="tiktok-content"><li class="muted">Cargando videos…</li></ul>
+              <a class="button" href="https://www.tiktok.com/@adahelprime" target="_blank" rel="noopener">Ver perfil en TikTok ↗</a>
+            </div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Canales de contenido</h2></header>
+            <div class="directory-body"><ul class="directory-links" data-channels="contenido"></ul></div>
+          </article>
+        </div>
+      </section>
+      <section id="faccion" class="directory-view" aria-label="Facción" hidden>
+        <div class="directory-grid">
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Builds de facciones</h2></header>
+            <div class="directory-body">
+              <ul class="directory-links" data-builds="1555546097827713205"></ul>
+              <ul class="directory-links" data-channels="faccion"></ul>
+            </div>
+          </article>
+          <article class="panel directory-card">
+            <header class="panel-head"><h2>Capas de facción</h2></header>
+            <div class="directory-body">
+              <p class="muted">Consulta el crafteo de capas desde Discord.</p>
+              <ul class="directory-links" id="faction-cape"></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

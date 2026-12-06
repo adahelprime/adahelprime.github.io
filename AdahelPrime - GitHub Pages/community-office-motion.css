@@ -1,0 +1,55 @@
+/* Guild Office motion adapted to ADAHELPRIME; decorative layers never take input. */
+body.prime-theme .prime-reactive { position:relative; isolation:isolate; }
+body.prime-theme .prime-spotlight {
+  position:absolute; inset:0; pointer-events:none; z-index:-1; border-radius:inherit; opacity:0;
+  background:radial-gradient(240px circle at var(--prime-pointer-x,50%) var(--prime-pointer-y,50%),#f0bd7024,transparent 75%);
+  transition:opacity 180ms ease;
+}
+html[data-community-effects=full] .prime-lit>.prime-spotlight { opacity:1; }
+body.prime-theme .prime-embers { position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:0; border-radius:inherit; }
+body.prime-theme .sidebar>.prime-embers { inset:auto 0 0; height:290px; }
+body.prime-theme .prime-ember {
+  position:absolute; bottom:-7px; left:var(--ember-x); width:2px; height:2px; border-radius:50%;
+  background:#f3cd86; box-shadow:0 0 7px #eaa858; opacity:0;
+  animation:prime-ember-rise var(--ember-duration) ease-out var(--ember-delay) infinite;
+}
+body.prime-theme .prime-ember:nth-child(even) { background:#ed7550; box-shadow:0 0 7px #c23628; }
+body.prime-theme .prime-mist { position:absolute; inset:0; z-index:0; pointer-events:none; border-radius:inherit; background:radial-gradient(ellipse at 78% 100%,#dba0512a,transparent 60%); animation:prime-mist-drift 13s ease-in-out infinite alternate; }
+body.prime-theme.prime-motion-ready .hero::after { display:none; }
+html[data-community-effects=full] body.prime-theme.prime-motion-ready .hero::before { inset:-7px; transform:translate3d(var(--prime-parallax-x,0px),var(--prime-parallax-y,0px),0); transition:transform 300ms ease-out; }
+body.prime-theme .prime-lamplight { position:absolute; inset:auto 0 0; height:280px; pointer-events:none; z-index:0; background:radial-gradient(ellipse at 35% 90%,#db7d3030,transparent 70%); animation:prime-lamplight 8s ease-in-out infinite alternate; }
+body.prime-theme .sidebar :is(.brand,nav,.guild-link) { position:relative; z-index:1; }
+body.prime-theme .sidebar nav { isolation:isolate; }
+body.prime-theme .prime-nav-marker { position:absolute; left:-1px; top:0; width:3px; height:0; pointer-events:none; z-index:3; border-radius:3px; opacity:0; background:linear-gradient(#ffe7b4,#d8aa5b,#a43e2d); box-shadow:0 0 12px #e9b46f75; transform:translate3d(0,var(--marker-y,0px),0); transition:transform 330ms cubic-bezier(.2,.7,.2,1),height 230ms ease; }
+body.prime-theme .prime-nav-marker.ready { opacity:1; }
+body.prime-theme .sidebar nav a[aria-current=page] { box-shadow:0 3px 12px #0005; }
+body.prime-theme .sidebar nav a[aria-current=page]::after { content:''; position:absolute; right:9px; top:calc(50% - 2px); width:4px; height:4px; border-radius:50%; background:#f3cd86; box-shadow:0 0 7px #edb464; animation:prime-active-glow 3s ease-in-out infinite; }
+/* Reflections are painted in the control background by motion.js, never in an
+   oversized pseudo-element or a layer that can escape into the workbench. */
+body.prime-theme .prime-ripple { position:fixed; z-index:1000; pointer-events:none; width:34px; height:34px; border:1px solid #f0cd8a; border-radius:50%; box-shadow:0 0 9px #ce623f88; transform:translate(-50%,-50%) scale(.15); animation:prime-click-ring 500ms ease-out both; }
+body.prime-theme .top-tools #communityEffectsToggle { min-height:34px; padding:6px 10px; font-size:12px; white-space:nowrap; }
+body.prime-theme .top-tools #communityEffectsToggle[aria-pressed=true] { border-color:#75644c; color:#bcae9a; background:#211a1c; }
+html[data-community-effects=full] body.prime-theme :is(input,select,textarea):focus-visible { box-shadow:0 0 0 3px #dfb56a1b,0 0 15px #d68d3c30; }
+html[data-community-effects=full] body.prime-theme .prime-stat-change { animation:prime-number-change 550ms ease-out both; }
+html[data-community-effects=full] body.prime-theme .office-view-enter { animation:office-view-enter 250ms ease-out both; }
+html[data-community-effects=full] body.prime-theme dialog[open] { animation:office-view-enter 200ms ease-out both; }
+@media(hover:hover) and (pointer:fine) {
+  html[data-community-effects=full] body.prime-theme :is(.panel,.forge-pane):hover { box-shadow:inset 0 1px #f2cd8826,0 8px 25px #0005,0 0 16px #bc603316; }
+  html[data-community-effects=full] body.prime-theme :is(.record-item,.forge-entry,.forge-result):hover { box-shadow:inset 0 1px #ffe0a828,0 5px 12px #0005,0 0 12px #dd9c4328; }
+  html[data-community-effects=full] body.prime-theme .metrics a:hover { box-shadow:inset 0 1px #f5d79940,0 8px 22px #0007,0 0 21px #e4ad4a36; }
+}
+@keyframes prime-ember-rise { 0%{opacity:0;transform:translate3d(0,0,0) scale(.65)} 18%{opacity:.75} 80%{opacity:.4} 100%{opacity:0;transform:translate3d(var(--ember-drift),-190px,0) scale(.8)} }
+@keyframes prime-mist-drift { from{opacity:.3;transform:translate3d(-5px,2px,0)} to{opacity:.7;transform:translate3d(5px,-2px,0)} }
+@keyframes prime-lamplight { from{opacity:.35} to{opacity:.8} }
+@keyframes prime-click-ring { to{transform:translate(-50%,-50%) scale(2.2);opacity:0} }
+@keyframes prime-active-glow { 0%,100%{opacity:.6;box-shadow:0 0 4px #edb464} 50%{opacity:1;box-shadow:0 0 10px 2px #edb46480} }
+@keyframes prime-number-change { 25%{color:#ffe0a1;text-shadow:0 0 14px #de9d4d77} }
+html[data-community-effects=reduced] body.prime-theme *,html[data-community-effects=reduced] body.prime-theme *::before,html[data-community-effects=reduced] body.prime-theme *::after { animation:none !important; transition:none !important; }
+html[data-community-effects=reduced] body.prime-theme :is(.prime-embers,.prime-mist,.prime-spotlight,.prime-ripple,.prime-foil) { display:none; }
+html[data-community-effects=reduced] body.prime-theme .prime-lamplight { opacity:.3; }
+html[data-community-effects=reduced] body.prime-theme :is(button,a.button,.metrics a,.forge-entry,.forge-result):hover { transform:none !important; }
+html[data-community-effects=reduced] body.prime-theme .hero::before { transform:none !important; }
+@media(prefers-reduced-motion:reduce) {
+  html:not([data-community-effects=full]) body.prime-theme :is(.prime-embers,.prime-mist,.prime-spotlight,.prime-ripple,.prime-foil) { display:none; }
+  html:not([data-community-effects=full]) body.prime-theme .hero::before { transform:none !important; }
+}
